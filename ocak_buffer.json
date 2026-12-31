@@ -1,0 +1,98 @@
+{
+ "kanal": "6b0da3af8541f09ecbf85e3c",
+ "org": "60a0efc783af52456902eb9d",
+ "gonderiler": [
+  {
+   "tarih": "03",
+   "durum": "ZAMANLANDI"
+  },
+  {
+   "tarih": "05",
+   "durum": "ZAMANLANDI"
+  },
+  {
+   "tarih": "07",
+   "durum": "ZAMANLANDI"
+  },
+  {
+   "tarih": "10",
+   "durum": "ZAMANLANDI"
+  },
+  {
+   "tarih": "12",
+   "durum": "ZAMANLANDI"
+  },
+  {
+   "tarih": "14",
+   "durum": "ZAMANLANDI"
+  },
+  {
+   "tarih": "17",
+   "durum": "ZAMANLANDI"
+  },
+  {
+   "tarih": "19",
+   "durum": "ZAMANLANDI"
+  },
+  {
+   "tarih": "2027-01-21T20:30:00+03:00",
+   "tur": "carousel",
+   "urls": [
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270121_carousel_01.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270121_carousel_02.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270121_carousel_03.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270121_carousel_04.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270121_carousel_05.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270121_carousel_06.jpg"
+   ],
+   "caption_kaynak": "captions-19-31-ocak.md",
+   "not_asset": "upload_asset url ile yükle; reel thumbnailOffset 1500",
+   "durum": "BEKLIYOR"
+  },
+  {
+   "tarih": "2027-01-24T20:30:00+03:00",
+   "tur": "reel",
+   "urls": [
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270124_reels_yorum7_kutuk_v3.mp4"
+   ],
+   "caption_kaynak": "captions-19-31-ocak.md",
+   "not_asset": "upload_asset url ile yükle; reel thumbnailOffset 1500",
+   "durum": "BEKLIYOR"
+  },
+  {
+   "tarih": "2027-01-26T21:00:00+03:00",
+   "tur": "reel",
+   "urls": [
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270126_reels_yorum8_tasyol_v3.mp4"
+   ],
+   "caption_kaynak": "captions-19-31-ocak.md",
+   "not_asset": "upload_asset url ile yükle; reel thumbnailOffset 1500",
+   "durum": "BEKLIYOR"
+  },
+  {
+   "tarih": "2027-01-28T20:30:00+03:00",
+   "tur": "carousel",
+   "urls": [
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270128_carousel_01.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270128_carousel_02.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270128_carousel_03.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270128_carousel_04.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270128_carousel_05.jpg",
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270128_carousel_06.jpg"
+   ],
+   "caption_kaynak": "captions-19-31-ocak.md",
+   "not_asset": "upload_asset url ile yükle; reel thumbnailOffset 1500",
+   "durum": "BEKLIYOR"
+  },
+  {
+   "tarih": "2027-01-31T20:30:00+03:00",
+   "tur": "reel",
+   "urls": [
+    "https://raw.githubusercontent.com/fyildirim0080/noira-medya/main/2027-01/20270131_reels_yorum9_kedi_v3.mp4"
+   ],
+   "caption_kaynak": "captions-19-31-ocak.md",
+   "not_asset": "upload_asset url ile yükle; reel thumbnailOffset 1500",
+   "durum": "BEKLIYOR"
+  }
+ ]
+}
